@@ -1,0 +1,57 @@
+{
+  "repo": "HP-Pavilion-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HP Pavilion Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Pavilion Intel (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "hp",
+    "pavilion"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HP/Pavilion/Pavilion 14 cs3xxx ce3xxx",
+      "slug": "hp-pavilion-14-cs3xxx-ce3xxx-efi",
+      "title_en": "HP Pavilion 14 cs3xxx ce3xxx",
+      "folder": "HP-Pavilion-14-cs3xxx-ce3xxx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/Pavilion/Pavilion g4",
+      "slug": "hp-pavilion-g4-efi",
+      "title_en": "HP Pavilion g4",
+      "folder": "HP-Pavilion-g4",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/Pavilion/光影精灵4 Pavilion Gaming 15-cx0xxx",
+      "slug": "hp-4-pavilion-gaming-15-cx0xxx-efi",
+      "title_en": "HP Pavilion Gaming 15-cx0xxx",
+      "folder": "HP-Pavilion-Gaming-15-cx0xxx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/Pavilion/光影精灵5 Pavilion Gaming 15-dk0xxx",
+      "slug": "hp-5-pavilion-gaming-15-dk0xxx-efi",
+      "title_en": "HP Pavilion Gaming 15-dk0xxx",
+      "folder": "HP-Pavilion-Gaming-15-dk0xxx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/Pavilion/光影精灵3 Pavilion Power 15-cb0xx",
+      "slug": "hp-3-pavilion-power-15-cb0xx-efi",
+      "title_en": "HP Pavilion Power 15-cb0xx",
+      "folder": "HP-Pavilion-Power-15-cb0xx",
+      "version": "1.0.8"
+    }
+  ]
+}
