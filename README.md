@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **HP Pavilion 14 cs3xxx ce3xxx** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Intel-Hackintosh-EFI/releases/download/latest/HP-Pavilion-14-cs3xxx-ce3xxx-EFI.7z) · [Details](https://ocboot.com/hp-pavilion-14-cs3xxx-ce3xxx-efi/)
-- **HP Pavilion g4** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Intel-Hackintosh-EFI/releases/download/latest/HP-Pavilion-g4-EFI.7z) · [Details](https://ocboot.com/hp-pavilion-g4-efi/)
-- **HP Pavilion Gaming 15-cx0xxx** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Intel-Hackintosh-EFI/releases/download/latest/HP-Pavilion-Gaming-15-cx0xxx-EFI.7z) · [Details](https://ocboot.com/hp-4-pavilion-gaming-15-cx0xxx-efi/)
-- **HP Pavilion Gaming 15-dk0xxx** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Intel-Hackintosh-EFI/releases/download/latest/HP-Pavilion-Gaming-15-dk0xxx-EFI.7z) · [Details](https://ocboot.com/hp-5-pavilion-gaming-15-dk0xxx-efi/)
-- **HP Pavilion Power 15-cb0xx** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Intel-Hackintosh-EFI/releases/download/latest/HP-Pavilion-Power-15-cb0xx-EFI.7z) · [Details](https://ocboot.com/hp-3-pavilion-power-15-cb0xx-efi/)
+- **HP Pavilion 14 cs3xxx ce3xxx** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Intel-Hackintosh-EFI/releases/download/latest/HP-Pavilion-14-cs3xxx-ce3xxx-EFI.7z) · [Details](https://ocboot.com/hp-pavilion-14-cs3xxx-ce3xxx-hackintosh-efi/)
+- **HP Pavilion g4** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Intel-Hackintosh-EFI/releases/download/latest/HP-Pavilion-g4-EFI.7z) · [Details](https://ocboot.com/hp-pavilion-g4-hackintosh-efi/)
+- **HP Pavilion Gaming 15-cx0xxx** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Intel-Hackintosh-EFI/releases/download/latest/HP-Pavilion-Gaming-15-cx0xxx-EFI.7z) · [Details](https://ocboot.com/hp-4-pavilion-gaming-15-cx0xxx-hackintosh-efi/)
+- **HP Pavilion Gaming 15-dk0xxx** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Intel-Hackintosh-EFI/releases/download/latest/HP-Pavilion-Gaming-15-dk0xxx-EFI.7z) · [Details](https://ocboot.com/hp-5-pavilion-gaming-15-dk0xxx-hackintosh-efi/)
+- **HP Pavilion Power 15-cb0xx** — [EFI Download](https://github.com/ocboot/HP-Pavilion-Intel-Hackintosh-EFI/releases/download/latest/HP-Pavilion-Power-15-cb0xx-EFI.7z) · [Details](https://ocboot.com/hp-3-pavilion-power-15-cb0xx-hackintosh-efi/)
 
 ## Installation Guide
 
